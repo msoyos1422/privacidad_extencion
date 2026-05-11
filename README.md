@@ -32,4 +32,4 @@ Esta extensión **no recopila, almacena ni transmite datos personales** ni infor
 ---
 
 ✅ **Resumen:**  
-La extensión opera completamente en el entorno del usuario, sin recopilar datos personales y sin comunicación externa, garantizando privacidad total.
+La extensión opera completamente en el entorno del usuario, sin recopilar datos personales y sin comunicación externa, si el usuario lo decea lo puede configurar, garantizando privacidad total y control de sus datos.
